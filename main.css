@@ -1,0 +1,99 @@
+main {
+    display: flex;
+    flex-direction: row;
+    align-items: stretch;
+    padding-top: 20px;
+}
+.personal-details {
+    width:250px;
+    text-align: center;
+}
+.personal-details p {
+    flex-wrap: wrap;
+}
+.profile-container{
+    display: flex;
+    flex-direction: column;
+    color:#F3F4F6;
+
+}
+.profile-container .tech-stack{
+    flex:1;
+}
+
+.skills{
+    display: flex;
+    flex:1;
+    flex-direction: column;
+    gap: 40px;
+}
+.hero-section{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #121212;
+    padding: 20px;
+
+}
+.tech-stack{
+    padding: 10px 10px 10px 15px;
+    background-color: #121212;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+
+}
+.skills{
+    background-color: #ffffff;
+    padding-left: 40px;
+    padding-right: 40px;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    color: #111827;
+
+}
+.skills h3{
+    color: #000000;
+}
+.skills a:hover{
+    color: #4F46E5;
+}
+.skills a{
+    color:#6366F1;
+    transition: all 0.2s ease-in-out;
+}
+.certificate-item a > h4{
+    text-align: center;
+}
+.certificate-item a{
+    text-decoration: none;
+
+}
+.certifications-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+.roms-section{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 40px;
+}
+.roms-section a{
+
+    text-decoration: none;
+    font-weight: bold;
+}
+.link-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: all 0.3s ease-in-out;
+}
+.link-container:hover{
+    color: #6366F1;
+    transform: translateY(-8px);
+}
+.roms-section .link-container{
+    gap: 10px;
+}
